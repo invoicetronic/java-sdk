@@ -4,12 +4,26 @@ The [Invoicetronic API][2] is a RESTful service that allows you to send and rece
 
 For more information, see  [Invoicetronic website][2]
 
+## Before you start
+
+For the full integration guide, tutorials, SDKs and quickstarts, see the **[Documentation](https://invoicetronic.com/en/docs/)**. A few cross-cutting topics worth knowing before integrating:
+
+- **[Prerequisites](https://invoicetronic.com/en/docs/prerequisites/)** — what you need to start in Sandbox and what's required to move to production.
+- **[API Keys](https://invoicetronic.com/en/docs/apikeys/)** — how `ik_live_` and `ik_test_` keys select the environment.
+- **[Sandbox](https://invoicetronic.com/en/docs/sandbox/)** — free test environment that mirrors the live workflow, with no credits consumed.
+- **[Rate Limiting](https://invoicetronic.com/en/docs/ratelimiting/)** — per-second, per-minute and per-day limits; how to handle `429 Too Many Requests`.
+- **[Pagination](https://invoicetronic.com/en/docs/pagination/)** — `page` and `page_size` parameters and the `Invoicetronic-Total-Count` response header.
+- **[CORS](https://invoicetronic.com/en/docs/cors/)** — calling the API from the browser; allowed origins are configured per key.
+- **[Webhooks](https://invoicetronic.com/en/docs/webhooks/)** — real-time event notifications with HMAC-SHA256 signature validation.
+- **[Localization](https://invoicetronic.com/en/docs/accept-language/)** — use the `Accept-Language` header to receive error messages in Italian, English or German.
+
 [1]: https://www.fatturapa.gov.it/it/sistemainterscambio/cose-il-sdi/
 [2]: https://invoicetronic.com/
 
-- API version: 1.12.0
 
-- Build date: 2026-04-21T14:06:48.175258Z[Etc/UTC]
+- API version: 1.14.0
+
+- Build date: 2026-07-07T07:14:59.942270Z[Etc/UTC]
 
 - Generator version: 7.20.0
 
@@ -46,7 +60,7 @@ Add this dependency to your project's POM:
 <dependency>
   <groupId>com.invoicetronic</groupId>
   <artifactId>java-sdk</artifactId>
-  <version>1.8</version>
+  <version>1.9</version>
   <scope>compile</scope>
 </dependency>
 ```
@@ -62,7 +76,7 @@ Add this dependency to your project's build file:
   }
 
   dependencies {
-     implementation "com.invoicetronic:java-sdk:1.8"
+     implementation "com.invoicetronic:java-sdk:1.9"
   }
 ```
 
@@ -76,7 +90,7 @@ mvn clean package
 
 Then manually install the following JARs:
 
-- `target/java-sdk-1.8.jar`
+- `target/java-sdk-1.9.jar`
 - `target/lib/*.jar`
 
 ## Getting Started

@@ -2,7 +2,7 @@ lazy val root = (project in file(".")).
   settings(
     organization := "com.invoicetronic",
     name := "java-sdk",
-    version := "1.8",
+    version := "1.9",
     scalaVersion := "2.11.12",
     scalacOptions ++= Seq("-feature"),
     compile / javacOptions ++= Seq("-Xlint:deprecation"),

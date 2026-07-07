@@ -19,7 +19,7 @@ All URIs are relative to *http://localhost*
 
 List webhooks
 
-Retrieve a paginated list of webhooks. Results can be filtered by company, description, enabled status, events, and URL.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
+Retrieve a paginated list of webhooks. Results can be filtered by company, description, enabled status, events, and URL.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  A webhook that fails continuously for 7 days (no successful delivery in between) is automatically disabled (&#x60;enabled&#x60; set to &#x60;false&#x60;) and the account owner is notified by email. To resume deliveries, set &#x60;enabled&#x60; back to &#x60;true&#x60; from the Dashboard or via &#x60;PATCH /webhook/{id}&#x60;.  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
 
 ### Example
 ```java
@@ -102,7 +102,7 @@ public class Example {
 
 Delete a webhook by id
 
-Delete a webhook subscription by its internal id.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
+Delete a webhook subscription by its internal id.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  A webhook that fails continuously for 7 days (no successful delivery in between) is automatically disabled (&#x60;enabled&#x60; set to &#x60;false&#x60;) and the account owner is notified by email. To resume deliveries, set &#x60;enabled&#x60; back to &#x60;true&#x60; from the Dashboard or via &#x60;PATCH /webhook/{id}&#x60;.  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
 
 ### Example
 ```java
@@ -171,7 +171,7 @@ public class Example {
 
 Get a webhook by id
 
-Retrieve a webhook by its internal id.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
+Retrieve a webhook by its internal id.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  A webhook that fails continuously for 7 days (no successful delivery in between) is automatically disabled (&#x60;enabled&#x60; set to &#x60;false&#x60;) and the account owner is notified by email. To resume deliveries, set &#x60;enabled&#x60; back to &#x60;true&#x60; from the Dashboard or via &#x60;PATCH /webhook/{id}&#x60;.  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
 
 ### Example
 ```java
@@ -240,7 +240,7 @@ public class Example {
 
 Add a webhook
 
-Create a new webhook subscription.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
+Create a new webhook subscription.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  A webhook that fails continuously for 7 days (no successful delivery in between) is automatically disabled (&#x60;enabled&#x60; set to &#x60;false&#x60;) and the account owner is notified by email. To resume deliveries, set &#x60;enabled&#x60; back to &#x60;true&#x60; from the Dashboard or via &#x60;PATCH /webhook/{id}&#x60;.  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
 
 ### Example
 ```java
@@ -309,7 +309,7 @@ public class Example {
 
 Update a webhook
 
-Update an existing webhook subscription.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
+Update an existing webhook subscription.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  A webhook that fails continuously for 7 days (no successful delivery in between) is automatically disabled (&#x60;enabled&#x60; set to &#x60;false&#x60;) and the account owner is notified by email. To resume deliveries, set &#x60;enabled&#x60; back to &#x60;true&#x60; from the Dashboard or via &#x60;PATCH /webhook/{id}&#x60;.  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
 
 ### Example
 ```java
