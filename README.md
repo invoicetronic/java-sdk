@@ -21,9 +21,9 @@ For the full integration guide, tutorials, SDKs and quickstarts, see the **[Docu
 [2]: https://invoicetronic.com/
 
 
-- API version: 1.14.0
+- API version: 1.15.0
 
-- Build date: 2026-07-07T07:14:59.942270Z[Etc/UTC]
+- Build date: 2026-09-09T08:21:13.048207Z[Etc/UTC]
 
 - Generator version: 7.20.0
 
@@ -60,7 +60,7 @@ Add this dependency to your project's POM:
 <dependency>
   <groupId>com.invoicetronic</groupId>
   <artifactId>java-sdk</artifactId>
-  <version>1.9</version>
+  <version>1.10</version>
   <scope>compile</scope>
 </dependency>
 ```
@@ -76,7 +76,7 @@ Add this dependency to your project's build file:
   }
 
   dependencies {
-     implementation "com.invoicetronic:java-sdk:1.9"
+     implementation "com.invoicetronic:java-sdk:1.10"
   }
 ```
 
@@ -90,7 +90,7 @@ mvn clean package
 
 Then manually install the following JARs:
 
-- `target/java-sdk-1.9.jar`
+- `target/java-sdk-1.10.jar`
 - `target/lib/*.jar`
 
 ## Getting Started

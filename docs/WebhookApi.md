@@ -295,12 +295,13 @@ public class Example {
 ### HTTP request headers
 
  - **Content-Type**: application/json
- - **Accept**: application/json
+ - **Accept**: application/json, application/problem+json
 
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 | **201** | Created |  -  |
+| **403** | Forbidden |  -  |
 | **422** | Unprocessable Content |  -  |
 
 <a id="webhookPut"></a>
@@ -364,13 +365,14 @@ public class Example {
 ### HTTP request headers
 
  - **Content-Type**: application/json
- - **Accept**: application/json
+ - **Accept**: application/json, application/problem+json
 
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 | **200** | OK |  -  |
 | **422** | Unprocessable Content |  -  |
+| **403** | Forbidden |  -  |
 
 <a id="webhookhistoryGet"></a>
 # **webhookhistoryGet**

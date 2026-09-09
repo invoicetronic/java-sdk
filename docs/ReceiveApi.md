@@ -105,13 +105,14 @@ public class Example {
 ### HTTP request headers
 
  - **Content-Type**: Not defined
- - **Accept**: application/json
+ - **Accept**: application/json, application/problem+json
 
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 | **200** | OK |  -  |
 | **404** | Not Found |  -  |
+| **403** | Forbidden |  -  |
 
 <a id="receiveIdDelete"></a>
 # **receiveIdDelete**
@@ -245,13 +246,14 @@ public class Example {
 ### HTTP request headers
 
  - **Content-Type**: Not defined
- - **Accept**: application/json
+ - **Accept**: application/json, application/problem+json
 
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 | **200** | OK |  -  |
 | **404** | Not Found |  -  |
+| **403** | Forbidden |  -  |
 
 <a id="receiveIdPayloadGet"></a>
 # **receiveIdPayloadGet**
@@ -318,6 +320,7 @@ null (empty response body)
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
+| **403** | Forbidden |  -  |
 | **200** | OK |  -  |
 | **404** | Not Found |  -  |
 
