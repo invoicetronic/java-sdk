@@ -21,9 +21,9 @@ For the full integration guide, tutorials, SDKs and quickstarts, see the **[Docu
 [2]: https://invoicetronic.com/
 
 
-- API version: 1.15.0
+- API version: 1.17.0
 
-- Build date: 2026-09-09T08:21:13.048207Z[Etc/UTC]
+- Build date: 2026-09-23T15:35:31.736403Z[Etc/UTC]
 
 - Generator version: 7.20.0
 
@@ -60,7 +60,7 @@ Add this dependency to your project's POM:
 <dependency>
   <groupId>com.invoicetronic</groupId>
   <artifactId>java-sdk</artifactId>
-  <version>1.10</version>
+  <version>1.11</version>
   <scope>compile</scope>
 </dependency>
 ```
@@ -76,7 +76,7 @@ Add this dependency to your project's build file:
   }
 
   dependencies {
-     implementation "com.invoicetronic:java-sdk:1.10"
+     implementation "com.invoicetronic:java-sdk:1.11"
   }
 ```
 
@@ -90,7 +90,7 @@ mvn clean package
 
 Then manually install the following JARs:
 
-- `target/java-sdk-1.10.jar`
+- `target/java-sdk-1.11.jar`
 - `target/lib/*.jar`
 
 ## Getting Started
@@ -168,6 +168,12 @@ Class | Method | HTTP request | Description
 *SendApi* | [**sendValidateXmlPost**](docs/SendApi.md#sendValidateXmlPost) | **POST** /send/validate/xml | Validate an invoice by xml
 *SendApi* | [**sendXmlPost**](docs/SendApi.md#sendXmlPost) | **POST** /send/xml | Add an invoice by xml
 *StatusApi* | [**statusGet**](docs/StatusApi.md#statusGet) | **GET** /status | Account status
+*SubkeyApi* | [**subkeyGet**](docs/SubkeyApi.md#subkeyGet) | **GET** /subkey | List restricted keys
+*SubkeyApi* | [**subkeyIdDelete**](docs/SubkeyApi.md#subkeyIdDelete) | **DELETE** /subkey/{id} | Delete a restricted key
+*SubkeyApi* | [**subkeyIdGet**](docs/SubkeyApi.md#subkeyIdGet) | **GET** /subkey/{id} | Get a restricted key by id
+*SubkeyApi* | [**subkeyIdRollPost**](docs/SubkeyApi.md#subkeyIdRollPost) | **POST** /subkey/{id}/roll | Roll the secrets of a restricted key
+*SubkeyApi* | [**subkeyPost**](docs/SubkeyApi.md#subkeyPost) | **POST** /subkey | Add a restricted key
+*SubkeyApi* | [**subkeyPut**](docs/SubkeyApi.md#subkeyPut) | **PUT** /subkey | Update a restricted key
 *UpdateApi* | [**updateGet**](docs/UpdateApi.md#updateGet) | **GET** /update | List updates
 *UpdateApi* | [**updateIdGet**](docs/UpdateApi.md#updateIdGet) | **GET** /update/{id} | Get an update by id
 *WebhookApi* | [**webhookGet**](docs/WebhookApi.md#webhookGet) | **GET** /webhook | List webhooks
@@ -185,11 +191,16 @@ Class | Method | HTTP request | Description
  - [DocumentData](docs/DocumentData.md)
  - [Error](docs/Error.md)
  - [Event](docs/Event.md)
+ - [Permissions](docs/Permissions.md)
  - [ProblemDetails](docs/ProblemDetails.md)
  - [Receive](docs/Receive.md)
  - [Send](docs/Send.md)
  - [SendReduced](docs/SendReduced.md)
  - [Status](docs/Status.md)
+ - [SubKey](docs/SubKey.md)
+ - [SubKeyRequest](docs/SubKeyRequest.md)
+ - [SubKeyUpdate](docs/SubKeyUpdate.md)
+ - [SubKeyWithSecrets](docs/SubKeyWithSecrets.md)
  - [Update](docs/Update.md)
  - [WebHook](docs/WebHook.md)
  - [WebHookHistory](docs/WebHookHistory.md)

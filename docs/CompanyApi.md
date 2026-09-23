@@ -365,6 +365,7 @@ public class Example {
 |-------------|-------------|------------------|
 | **200** | OK |  -  |
 | **422** | Unprocessable Content |  -  |
+| **404** | Not Found |  -  |
 | **403** | Forbidden |  -  |
 
 <a id="companyVatGet"></a>

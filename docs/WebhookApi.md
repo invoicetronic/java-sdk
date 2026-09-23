@@ -19,7 +19,7 @@ All URIs are relative to *http://localhost*
 
 List webhooks
 
-Retrieve a paginated list of webhooks. Results can be filtered by company, description, enabled status, events, and URL.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  A webhook that fails continuously for 7 days (no successful delivery in between) is automatically disabled (&#x60;enabled&#x60; set to &#x60;false&#x60;) and the account owner is notified by email. To resume deliveries, set &#x60;enabled&#x60; back to &#x60;true&#x60; from the Dashboard or via &#x60;PATCH /webhook/{id}&#x60;.  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
+Retrieve a paginated list of webhooks. Results can be filtered by company, description, enabled status, events, and URL.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  Failed deliveries (any non-2xx response except &#x60;410 Gone&#x60;, or a network error or timeout) are retried up to 7 times, about 1 minute, 5 minutes, 30 minutes, 2 hours, 6 hours, 12 hours and 24 hours after the previous attempt: 8 attempts over about 45 hours. Delivery is therefore *at least once*: use the event &#x60;id&#x60; in the payload to discard duplicates. Each request carries an &#x60;Invoicetronic-Delivery-Attempt&#x60; header with the attempt number. Responding with &#x60;410 Gone&#x60; disables the webhook and stops the retries.  A webhook that fails continuously for 7 days (no successful delivery in between) is automatically disabled (&#x60;enabled&#x60; set to &#x60;false&#x60;) and the account owner is notified by email. To resume deliveries, set &#x60;enabled&#x60; back to &#x60;true&#x60; from the Dashboard or via &#x60;PATCH /webhook/{id}&#x60;.  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
 
 ### Example
 ```java
@@ -102,7 +102,7 @@ public class Example {
 
 Delete a webhook by id
 
-Delete a webhook subscription by its internal id.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  A webhook that fails continuously for 7 days (no successful delivery in between) is automatically disabled (&#x60;enabled&#x60; set to &#x60;false&#x60;) and the account owner is notified by email. To resume deliveries, set &#x60;enabled&#x60; back to &#x60;true&#x60; from the Dashboard or via &#x60;PATCH /webhook/{id}&#x60;.  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
+Delete a webhook subscription by its internal id.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  Failed deliveries (any non-2xx response except &#x60;410 Gone&#x60;, or a network error or timeout) are retried up to 7 times, about 1 minute, 5 minutes, 30 minutes, 2 hours, 6 hours, 12 hours and 24 hours after the previous attempt: 8 attempts over about 45 hours. Delivery is therefore *at least once*: use the event &#x60;id&#x60; in the payload to discard duplicates. Each request carries an &#x60;Invoicetronic-Delivery-Attempt&#x60; header with the attempt number. Responding with &#x60;410 Gone&#x60; disables the webhook and stops the retries.  A webhook that fails continuously for 7 days (no successful delivery in between) is automatically disabled (&#x60;enabled&#x60; set to &#x60;false&#x60;) and the account owner is notified by email. To resume deliveries, set &#x60;enabled&#x60; back to &#x60;true&#x60; from the Dashboard or via &#x60;PATCH /webhook/{id}&#x60;.  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
 
 ### Example
 ```java
@@ -171,7 +171,7 @@ public class Example {
 
 Get a webhook by id
 
-Retrieve a webhook by its internal id.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  A webhook that fails continuously for 7 days (no successful delivery in between) is automatically disabled (&#x60;enabled&#x60; set to &#x60;false&#x60;) and the account owner is notified by email. To resume deliveries, set &#x60;enabled&#x60; back to &#x60;true&#x60; from the Dashboard or via &#x60;PATCH /webhook/{id}&#x60;.  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
+Retrieve a webhook by its internal id.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  Failed deliveries (any non-2xx response except &#x60;410 Gone&#x60;, or a network error or timeout) are retried up to 7 times, about 1 minute, 5 minutes, 30 minutes, 2 hours, 6 hours, 12 hours and 24 hours after the previous attempt: 8 attempts over about 45 hours. Delivery is therefore *at least once*: use the event &#x60;id&#x60; in the payload to discard duplicates. Each request carries an &#x60;Invoicetronic-Delivery-Attempt&#x60; header with the attempt number. Responding with &#x60;410 Gone&#x60; disables the webhook and stops the retries.  A webhook that fails continuously for 7 days (no successful delivery in between) is automatically disabled (&#x60;enabled&#x60; set to &#x60;false&#x60;) and the account owner is notified by email. To resume deliveries, set &#x60;enabled&#x60; back to &#x60;true&#x60; from the Dashboard or via &#x60;PATCH /webhook/{id}&#x60;.  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
 
 ### Example
 ```java
@@ -240,7 +240,7 @@ public class Example {
 
 Add a webhook
 
-Create a new webhook subscription.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  A webhook that fails continuously for 7 days (no successful delivery in between) is automatically disabled (&#x60;enabled&#x60; set to &#x60;false&#x60;) and the account owner is notified by email. To resume deliveries, set &#x60;enabled&#x60; back to &#x60;true&#x60; from the Dashboard or via &#x60;PATCH /webhook/{id}&#x60;.  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
+Create a new webhook subscription.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  Failed deliveries (any non-2xx response except &#x60;410 Gone&#x60;, or a network error or timeout) are retried up to 7 times, about 1 minute, 5 minutes, 30 minutes, 2 hours, 6 hours, 12 hours and 24 hours after the previous attempt: 8 attempts over about 45 hours. Delivery is therefore *at least once*: use the event &#x60;id&#x60; in the payload to discard duplicates. Each request carries an &#x60;Invoicetronic-Delivery-Attempt&#x60; header with the attempt number. Responding with &#x60;410 Gone&#x60; disables the webhook and stops the retries.  A webhook that fails continuously for 7 days (no successful delivery in between) is automatically disabled (&#x60;enabled&#x60; set to &#x60;false&#x60;) and the account owner is notified by email. To resume deliveries, set &#x60;enabled&#x60; back to &#x60;true&#x60; from the Dashboard or via &#x60;PATCH /webhook/{id}&#x60;.  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
 
 ### Example
 ```java
@@ -310,7 +310,7 @@ public class Example {
 
 Update a webhook
 
-Update an existing webhook subscription.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  A webhook that fails continuously for 7 days (no successful delivery in between) is automatically disabled (&#x60;enabled&#x60; set to &#x60;false&#x60;) and the account owner is notified by email. To resume deliveries, set &#x60;enabled&#x60; back to &#x60;true&#x60; from the Dashboard or via &#x60;PATCH /webhook/{id}&#x60;.  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
+Update an existing webhook subscription.  **Webhooks** allow you to receive notifications to an external service when specific events occur, such as invoice creation or status updates. You can subscribe to specific events and receive a notification when they occur.  You can also manage webhooks via the [Dashboard](https://dashboard.invoicetronic.com).  Failed deliveries (any non-2xx response except &#x60;410 Gone&#x60;, or a network error or timeout) are retried up to 7 times, about 1 minute, 5 minutes, 30 minutes, 2 hours, 6 hours, 12 hours and 24 hours after the previous attempt: 8 attempts over about 45 hours. Delivery is therefore *at least once*: use the event &#x60;id&#x60; in the payload to discard duplicates. Each request carries an &#x60;Invoicetronic-Delivery-Attempt&#x60; header with the attempt number. Responding with &#x60;410 Gone&#x60; disables the webhook and stops the retries.  A webhook that fails continuously for 7 days (no successful delivery in between) is automatically disabled (&#x60;enabled&#x60; set to &#x60;false&#x60;) and the account owner is notified by email. To resume deliveries, set &#x60;enabled&#x60; back to &#x60;true&#x60; from the Dashboard or via &#x60;PATCH /webhook/{id}&#x60;.  For more information, see the **[Webhooks documentation page](https://invoicetronic.com/en/docs/webhooks/)**.
 
 ### Example
 ```java
@@ -372,6 +372,7 @@ public class Example {
 |-------------|-------------|------------------|
 | **200** | OK |  -  |
 | **422** | Unprocessable Content |  -  |
+| **404** | Not Found |  -  |
 | **403** | Forbidden |  -  |
 
 <a id="webhookhistoryGet"></a>
@@ -380,7 +381,7 @@ public class Example {
 
 List webhook history items
 
-Webhook history items are stored in the database and can be accessed via the API. They are preserved for 15 in both the live and sandbox environments.
+Webhook history items are stored in the database and can be accessed via the API. They are preserved for 15 days in both the live and sandbox environments.  Each delivery attempt is recorded as a separate item: retries of the same event share the same &#x60;event_id&#x60; and have an increasing &#x60;attempt&#x60; number.
 
 ### Example
 ```java
@@ -455,7 +456,7 @@ public class Example {
 
 Get a webhook history item by id
 
-Webhook history items are stored in the database and can be accessed via the API. They are preserved for 15 in both the live and sandbox environments.
+Webhook history items are stored in the database and can be accessed via the API. They are preserved for 15 days in both the live and sandbox environments.  Each delivery attempt is recorded as a separate item: retries of the same event share the same &#x60;event_id&#x60; and have an increasing &#x60;attempt&#x60; number.
 
 ### Example
 ```java
