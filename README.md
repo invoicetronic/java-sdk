@@ -10,6 +10,7 @@ For the full integration guide, tutorials, SDKs and quickstarts, see the **[Docu
 
 - **[Prerequisites](https://invoicetronic.com/en/docs/prerequisites/)** — what you need to start in Sandbox and what's required to move to production.
 - **[API Keys](https://invoicetronic.com/en/docs/apikeys/)** — how `ik_live_` and `ik_test_` keys select the environment.
+- **[Restricted Keys](https://invoicetronic.com/en/docs/sub-keys/)** — keys limited to some companies and permissions, managed from the Dashboard or through `/subkey`.
 - **[Sandbox](https://invoicetronic.com/en/docs/sandbox/)** — free test environment that mirrors the live workflow, with no credits consumed.
 - **[Rate Limiting](https://invoicetronic.com/en/docs/ratelimiting/)** — per-second, per-minute and per-day limits; how to handle `429 Too Many Requests`.
 - **[Pagination](https://invoicetronic.com/en/docs/pagination/)** — `page` and `page_size` parameters and the `Invoicetronic-Total-Count` response header.
@@ -21,9 +22,9 @@ For the full integration guide, tutorials, SDKs and quickstarts, see the **[Docu
 [2]: https://invoicetronic.com/
 
 
-- API version: 1.17.0
+- API version: 1.20.3
 
-- Build date: 2026-09-23T15:35:31.736403Z[Etc/UTC]
+- Build date: 2026-11-01T18:06:26.272560Z[Etc/UTC]
 
 - Generator version: 7.20.0
 
@@ -60,7 +61,7 @@ Add this dependency to your project's POM:
 <dependency>
   <groupId>com.invoicetronic</groupId>
   <artifactId>java-sdk</artifactId>
-  <version>1.11</version>
+  <version>1.12</version>
   <scope>compile</scope>
 </dependency>
 ```
@@ -76,7 +77,7 @@ Add this dependency to your project's build file:
   }
 
   dependencies {
-     implementation "com.invoicetronic:java-sdk:1.11"
+     implementation "com.invoicetronic:java-sdk:1.12"
   }
 ```
 
@@ -90,7 +91,7 @@ mvn clean package
 
 Then manually install the following JARs:
 
-- `target/java-sdk-1.11.jar`
+- `target/java-sdk-1.12.jar`
 - `target/lib/*.jar`
 
 ## Getting Started
