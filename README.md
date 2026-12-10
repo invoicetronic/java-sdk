@@ -22,9 +22,9 @@ For the full integration guide, tutorials, SDKs and quickstarts, see the **[Docu
 [2]: https://invoicetronic.com/
 
 
-- API version: 1.20.3
+- API version: 1.21.0
 
-- Build date: 2026-11-01T18:06:26.272560Z[Etc/UTC]
+- Build date: 2026-12-10T08:26:35.573402Z[Etc/UTC]
 
 - Generator version: 7.20.0
 
@@ -61,7 +61,7 @@ Add this dependency to your project's POM:
 <dependency>
   <groupId>com.invoicetronic</groupId>
   <artifactId>java-sdk</artifactId>
-  <version>1.12</version>
+  <version>1.13</version>
   <scope>compile</scope>
 </dependency>
 ```
@@ -77,7 +77,7 @@ Add this dependency to your project's build file:
   }
 
   dependencies {
-     implementation "com.invoicetronic:java-sdk:1.12"
+     implementation "com.invoicetronic:java-sdk:1.13"
   }
 ```
 
@@ -91,7 +91,7 @@ mvn clean package
 
 Then manually install the following JARs:
 
-- `target/java-sdk-1.12.jar`
+- `target/java-sdk-1.13.jar`
 - `target/lib/*.jar`
 
 ## Getting Started
@@ -177,6 +177,7 @@ Class | Method | HTTP request | Description
 *SubkeyApi* | [**subkeyPut**](docs/SubkeyApi.md#subkeyPut) | **PUT** /subkey | Update a restricted key
 *UpdateApi* | [**updateGet**](docs/UpdateApi.md#updateGet) | **GET** /update | List updates
 *UpdateApi* | [**updateIdGet**](docs/UpdateApi.md#updateIdGet) | **GET** /update/{id} | Get an update by id
+*UpdateApi* | [**updateIdNotificationGet**](docs/UpdateApi.md#updateIdNotificationGet) | **GET** /update/{id}/notification | Get the original SDI notification file of an update
 *WebhookApi* | [**webhookGet**](docs/WebhookApi.md#webhookGet) | **GET** /webhook | List webhooks
 *WebhookApi* | [**webhookIdDelete**](docs/WebhookApi.md#webhookIdDelete) | **DELETE** /webhook/{id} | Delete a webhook by id
 *WebhookApi* | [**webhookIdGet**](docs/WebhookApi.md#webhookIdGet) | **GET** /webhook/{id} | Get a webhook by id
